@@ -2,8 +2,10 @@
 
 ## Client archetype
 Bahrain retail bank subscriber-retention desk (sector archetype only; no real company named).
-Primary industry: Banking & Financial Services.
-Fused industries: Telecommunications, Retail.
+Primary industry: Computer Vision (locked list position 47).
+Fused industries: Telecommunication, Growth / Revenue Analytics.
+- Telecommunication: the subscriber book follows telco-style churn patterns.
+- Growth / Revenue Analytics: retention scoring protects recurring revenue.
 Country: Bahrain. Currency: BHD.
 
 ## Problem

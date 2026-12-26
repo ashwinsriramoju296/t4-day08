@@ -2,6 +2,8 @@
 
 Headline number: holdout accuracy 0.8333, 14 of 30 subscribers in HIGH band, on 30 committed rows.
 
+Primary industry: Computer Vision (locked list position 47). Fused industries: Telecommunication, Growth / Revenue Analytics.
+
 ## results.json
 ```json
 {

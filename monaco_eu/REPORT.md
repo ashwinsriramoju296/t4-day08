@@ -2,6 +2,8 @@
 
 Headline number: holdout accuracy 0.5667, 15 of 30 bookings in HIGH band, on 30 committed rows.
 
+Primary industry: GenAI (locked list position 48). Fused industries: Hotel, E-Commerce.
+
 ## results.json
 ```json
 {

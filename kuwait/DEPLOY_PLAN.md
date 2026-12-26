@@ -2,8 +2,10 @@
 
 ## Client archetype
 Kuwait petrochemical plant operator (sector archetype only; no real company named).
-Primary industry: Oil & Gas Services.
-Fused industries: Manufacturing, Industrial IoT.
+Primary industry: Observability / Security (locked list position 46).
+Fused industries: Hardware / IoT / VLSI / Chip Design, Manufacturing.
+- Hardware / IoT / VLSI / Chip Design: sensor hardware and edge devices feed the condition score.
+- Manufacturing: the petrochemical plant is a manufacturing site.
 Country: Kuwait. Currency: KWD.
 
 ## Problem

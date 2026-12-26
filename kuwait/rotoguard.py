@@ -1,8 +1,9 @@
 """ROTAGUARD forward-deployment proof: rotating equipment condition guard.
 
 Client archetype: Kuwait petrochemical plant operator (sector archetype only; no
-real client named). Industry (primary): Oil & Gas Services. Fused industries:
-Manufacturing, Industrial IoT.
+real client named). Industry (primary): Observability / Security (locked list
+position 46). Fused industries: Hardware / IoT / VLSI / Chip Design,
+Manufacturing.
 Country: Kuwait. Currency: KWD.
 Dataset: NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set,
 NASA Ames PCoE, Saxena and Goebel 2008 (used as a proxy for rotating

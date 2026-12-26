@@ -1,8 +1,8 @@
 """LOYALGUARD forward-deployment proof: subscriber retention guard.
 
 Client archetype: Bahrain retail bank subscriber-retention desk (sector archetype
-only; no real client named). Industry (primary): Banking & Financial Services.
-Fused industries: Telecommunications, Retail.
+only; no real client named). Industry (primary): Computer Vision (locked list
+position 47). Fused industries: Telecommunication, Growth / Revenue Analytics.
 Country: Bahrain. Currency: BHD.
 Dataset: Kaggle Telco Customer Churn (blastchar, IBM sample, 7,043 rows) used as
 the subscriber churn benchmark. Model: deterministic weighted scorecard built
@@ -90,6 +90,7 @@ class LoyalguardModel:
             raise ValueError("dataset missing column(s): " + ", ".join(sorted(missing)))
         churns = [1 if str(r["Churn"]).strip().lower() == "yes" else 0 for r in rows]
         self.churn_rate = sum(churns) / len(churns)
+        # weight per factor level = churn rate in that level - base rate
         weights = {}
         for f in RISK_FACTORS:
             levels = {}

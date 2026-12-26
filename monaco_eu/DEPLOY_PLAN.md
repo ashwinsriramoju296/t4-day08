@@ -2,8 +2,10 @@
 
 ## Client archetype
 Monaco serviced-residence (apart-hotel) operator (sector archetype only; no real company named).
-Primary industry: Real Estate & Property Management.
-Fused industries: Hospitality, Transportation.
+Primary industry: GenAI (locked list position 48).
+Fused industries: Hotel, E-Commerce.
+- Hotel: the serviced residence is a hotel-style accommodation asset.
+- E-Commerce: bookings flow through an online booking engine.
 Country: Monaco/EU. Currency: EUR.
 
 ## Problem

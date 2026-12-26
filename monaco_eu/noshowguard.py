@@ -1,8 +1,8 @@
 """NOSHOWGUARD forward-deployment proof: booking no-show risk guard.
 
 Client archetype: Monaco serviced-residence (apart-hotel) operator (sector
-archetype only; no real client named). Industry (primary): Real Estate &
-Property Management. Fused industries: Hospitality, Transportation.
+archetype only; no real client named). Industry (primary): GenAI (locked list
+position 48). Fused industries: Hotel, E-Commerce.
 Country: Monaco/EU. Currency: EUR.
 Dataset: Kaggle Hotel Booking Demand, Jesse Mostipak, original Antonio, Almeida,
 Nunes, Data in Brief Vol 22, 2019. Model: deterministic no-show risk score from

@@ -2,6 +2,8 @@
 
 Headline number: sample health score 3.471, band WATCH, on 30 committed rows.
 
+Primary industry: Observability / Security (locked list position 46). Fused industries: Hardware / IoT / VLSI / Chip Design, Manufacturing.
+
 ## results.json
 ```json
 {
