@@ -1,0 +1,17 @@
+{
+  "model": "LOYALGUARD",
+  "currency": "BHD",
+  "rows_used": 30,
+  "base_churn_rate_pct": 36.67,
+  "sample_client": "7590-VHVEG",
+  "sample_risk_score": 100.0,
+  "sample_band": "HIGH",
+  "sample_action": "RETENTION_OUTREACH_NOW",
+  "client_count": 30,
+  "high_risk_count": 14,
+  "medium_risk_count": 4,
+  "low_risk_count": 12,
+  "high_risk_share_pct": 46.67,
+  "holdout_accuracy": 0.8333,
+  "deploy_health": {"model": "LOYALGUARD", "version": "1.0.0", "trained": true, "rows_used": 30, "status": "OK"}
+}
