@@ -1,0 +1,17 @@
+{
+  "model": "ROTAGUARD",
+  "currency": "KWD",
+  "rows_used": 30,
+  "sample_asset": 1,
+  "sample_cycle": 9,
+  "sample_health_score": 3.471,
+  "sample_band": "WATCH",
+  "sample_action": "SCHEDULE_MAINTENANCE_WINDOW",
+  "fleet_size": 30,
+  "critical_count": 0,
+  "watch_count": 9,
+  "healthy_count": 21,
+  "critical_share_pct": 0.0,
+  "watch_or_above_share_pct": 30.0,
+  "deploy_health": {"model": "ROTAGUARD", "version": "1.0.0", "trained": true, "rows_used": 30, "status": "OK"}
+}
