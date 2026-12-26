@@ -1,0 +1,17 @@
+{
+  "model": "NOSHOWGUARD",
+  "currency": "EUR",
+  "rows_used": 30,
+  "base_noshow_rate_pct": 13.33,
+  "sample_booking": "B0",
+  "sample_risk_score": 60.33,
+  "sample_band": "HIGH",
+  "sample_action": "REQUIRE_DEPOSIT_OR_OVERBOOK_BUFFER",
+  "booking_count": 30,
+  "high_risk_count": 15,
+  "medium_risk_count": 15,
+  "low_risk_count": 0,
+  "high_risk_share_pct": 50.0,
+  "holdout_accuracy": 0.5667,
+  "deploy_health": {"model": "NOSHOWGUARD", "version": "1.0.0", "trained": true, "rows_used": 30, "status": "OK"}
+}
